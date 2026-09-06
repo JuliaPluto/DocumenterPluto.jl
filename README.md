@@ -1,5 +1,8 @@
 # DocumenterPluto.jl
 
+> [!warning]
+> This package is still in development, and we **need your help**! Finishing the Pluto Documenter plugin is a fun and relatively easy project for a new contributor – [read more here](https://github.com/JuliaPluto/Pluto.jl/issues/3602).
+
 [![Build Status](https://github.com/JuliaPluto/DocumenterPluto.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/JuliaPluto/DocumenterPluto.jl/actions/workflows/CI.yml?query=branch%3Amain)
 [![Docs](https://img.shields.io/badge/docs-dev-blue.svg)](https://JuliaPluto.github.io/DocumenterPluto.jl/dev/)
 
