@@ -12,7 +12,7 @@ A [Documenter.jl](https://documenter.juliadocs.org) plugin to embed
 ## Requirements
 
 - Julia 1.10+
-- _(still unreleased)_ Documenter 1.9+ (for `RawHTMLHeadContent`), waiting for https://github.com/JuliaDocs/Documenter.jl/issues/2933
+- Documenter 1.18+ (for [adding HTML head assets during the build](https://github.com/JuliaDocs/Documenter.jl/pull/2925))
 - Pluto 0.20+
 
 ## Usage

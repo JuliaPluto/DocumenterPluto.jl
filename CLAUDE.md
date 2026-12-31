@@ -55,8 +55,8 @@ One non-obvious detail from PlutoSliderServer: before packing the state, we
 `delete!(state, "status_tree")`. That key is a transient UI hint that isn't
 needed to replay a completed run and isn't guaranteed to be MsgPack-clean.
 
-**Documenter.jl** (pinned at `"1.9"` — the version that shipped
-`RawHTMLHeadContent`, see PR #2726):
+**Documenter.jl** (requires 1.18+ to append `RawHTMLHeadContent` to
+`HTML.assets` during the build, see PR #2925):
 
 - `Documenter.AbstractDocumenterBlock` (base type for `PlutoBlock`)
 - `Documenter.Expanders.ExpanderPipeline` + `Documenter.Builder.DocumentPipeline`
